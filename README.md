@@ -1,3 +1,5 @@
+               SALES DASHBOARD PROJECT
+
 This Power BI dashboard analyzes:
  -Total Revenue
  -Total Orders
